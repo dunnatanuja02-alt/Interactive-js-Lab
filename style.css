@@ -200,3 +200,96 @@ footer {
     margin-top: 12px;
     line-height: 1.6;
 }
+/* FOOD MENU */
+
+.food-menu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.food-card {
+    background-color: #f0e0d2;
+    padding: 25px 15px;
+    text-align: center;
+    border-radius: 10px;
+    border: 1px solid #d5b9a5;
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+}
+
+.food-card h3 {
+    color: #713b2e;
+    margin-bottom: 12px;
+}
+
+.food-card p {
+    font-size: 17px;
+    font-weight: bold;
+}
+
+
+/* SHOPPING CART */
+
+.cart-section {
+    background-color: #fff8f0;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 10px;
+    border: 1px solid #d5b9a5;
+}
+
+.cart-section h2 {
+    color: #713b2e;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.bill-summary {
+    background-color: #f0e0d2;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+    line-height: 2;
+}
+
+.bill-summary h3 {
+    color: #713b2e;
+}
+/* CART ITEM STYLING */
+
+.cart-item {
+    background-color: white;
+    border: 1px solid #d5b9a5;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 8px;
+}
+
+.cart-item h3 {
+    color: #713b2e;
+    margin-bottom: 10px;
+}
+
+.cart-item p {
+    margin: 8px 0;
+}
+
+.cart-item button {
+    background-color: #713b2e;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    margin: 5px 3px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.cart-item button:hover {
+    background-color: #a65d40;
+}
