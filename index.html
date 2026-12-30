@@ -16,381 +16,52 @@
 <nav class="navbar">
 
     <a href="#home">Home</a>
-
-    <a href="#variables">Variables & Scope</a>
-
-    <a href="#functions">Functions</a>
-
-    <a href="#events">Events</a>
-
-    <a href="#triggers">Event Triggers</a>
-
-    <a href="#popups">Popup Boxes</a>
-
+    <a href="#about us">about us</a>
     <a href="#menu">Food Menu</a>
+    <a href="#mycart">My Cart</a>
+    <a href="#contact">Contact </a>
 
 </nav>
 <main>
 
 <section id="home" class="hero">
 
+   <!-- HOME SECTION -->
+<section id="home" class="hero">
     <h2>Welcome to Campus Canteen</h2>
 
     <p>
-        Enjoy delicious food at affordable prices.
-        Explore our menu and place your order online.
+        Delicious Food, Affordable Prices!
     </p>
-
-    <a href="#menu" class="main-btn">
-        Explore Food Menu
-    </a>
-
-</section>
-<section id="variables" class="content-section">
-
-    <h2>JavaScript Variables & Scope</h2>
 
     <p>
-        Variables are used to store data in JavaScript.
-        JavaScript provides three keywords: var, let and const.
+        Your favourite campus meals are just a click away.
+        Explore our menu and order your food easily.
     </p>
 
-    <div class="topic-box">
-        <h3>1. var</h3>
-        <p>Used to declare a variable that can be reassigned.</p>
-    </div>
-
-    <div class="topic-box">
-        <h3>2. let</h3>
-        <p>Used to declare a variable that can be reassigned within its scope.</p>
-    </div>
-
-    <div class="topic-box">
-        <h3>3. const</h3>
-        <p>Used to declare a variable that cannot be reassigned.</p>
-    </div>
-
-    <h3>Types of Scope</h3>
-
-    <ul class="scope-list">
-        <li>Global Scope</li>
-        <li>Function Scope</li>
-        <li>Block Scope</li>
-        <li>Lexical Scope</li>
-    </ul>
-
-    <p>Open the browser console to see the JavaScript examples.</p>
+    <a href="#menu" class="main-btn">Order Now</a>
+</section>
 
 </section>
-<section id="functions" class="content-section">
-
-    <h2>JavaScript Functions</h2>
+<!-- ABOUT US SECTION -->
+<section id="about" class="content-section">
+    <h2>About Our Canteen</h2>
 
     <p>
-        A function is a reusable block of code designed to perform a particular task.
+        Welcome to Campus Canteen! We provide delicious,
+        fresh and affordable food .
+        
     </p>
 
-    <div class="topic-box">
-        <h3>1. Function Declaration</h3>
-        <p>A function created using the function keyword.</p>
+    <div class="about-info">
+        <h3>Why Choose Us?</h3>
+        <ul>
+            <li>Fresh and tasty food</li>
+            <li>Affordable prices</li>
+            <li>Quick and easy ordering</li>
+            <li>Friendly service</li>
+        </ul>
     </div>
-
-    <div class="topic-box">
-        <h3>2. Function Expression</h3>
-        <p>A function stored inside a variable.</p>
-    </div>
-
-    <div class="topic-box">
-        <h3>3. Arrow Function</h3>
-        <p>A shorter way to write a function using the arrow symbol (=&gt;).</p>
-    </div>
-
-    <div class="topic-box">
-        <h3>4. Anonymous Function</h3>
-        <p>A function without a name.</p>
-    </div>
-
-    <div class="topic-box">
-        <h3>5. IIFE</h3>
-        <p>An Immediately Invoked Function Expression that executes immediately after creation.</p>
-    </div>
-
-    <h3>Function Examples</h3>
-
-    <button onclick="showFunctionExamples()" class="demo-btn">
-        Run Function Examples
-    </button>
-
-    <p id="functionOutput" class="output-box">
-        Click the button to see the function examples.
-    </p>
-
-</section>
-<!-- JAVASCRIPT EVENTS SECTION -->
-<section id="events" class="content-section">
-
-    <h2>JavaScript Events</h2>
-
-    <p>Events allow JavaScript to respond to user actions.</p>
-
-    <!-- MOUSE EVENTS -->
-    <div class="topic-box">
-        <h3>1. Mouse Events</h3>
-
-        <button id="clickBtn" class="demo-btn">Click Me</button>
-
-        <div id="mouseArea">
-            Move your mouse over this area.
-        </div>
-
-        <p id="mouseOutput">Mouse event output appears here.</p>
-    </div>
-
-    <!-- KEYBOARD EVENTS -->
-    <div class="topic-box">
-        <h3>2. Keyboard Events</h3>
-
-        <input type="text" id="keyboardInput"
-               placeholder="Type something here">
-
-        <p id="keyboardOutput">Keyboard event output appears here.</p>
-    </div>
-
-    <!-- FORM EVENTS -->
-    <div class="topic-box">
-        <h3>3. Form Events</h3>
-
-        <form id="demoForm">
-
-            <label for="studentInput">Enter your name:</label>
-
-            <input type="text" id="studentInput"
-                   placeholder="Your name" required>
-
-            <br><br>
-
-            <label for="courseSelect">Select your course:</label>
-
-            <select id="courseSelect">
-                <option value="">Select Course</option>
-                <option value="CSE">CSE</option>
-                <option value="ECE">ECE</option>
-                <option value="EEE">EEE</option>
-            </select>
-
-            <br><br>
-
-            <button type="submit" class="demo-btn">
-                Submit
-            </button>
-
-        </form>
-
-        <p id="formOutput">Form event output appears here.</p>
-    </div>
-    <div class="topic-box">
-        <h3>4. Window and Document Events</h3>
-
-        <p id="windowOutput">
-            Resize your browser window to see the event.
-        </p>
-
-    </div>
-
-</section>
-<!-- JAVASCRIPT EVENTS SECTION -->
-<section id="events" class="content-section">
-
-    <h2>JavaScript Events</h2>
-
-    <p>Events allow JavaScript to respond to user actions.</p>
-
-    <!-- MOUSE EVENTS -->
-    <div class="topic-box">
-        <h3>1. Mouse Events</h3>
-
-        <button id="clickBtn" class="demo-btn">Click Me</button>
-
-        <div id="mouseArea">
-            Move your mouse over this area.
-        </div>
-
-        <p id="mouseOutput">Mouse event output appears here.</p>
-    </div>
-
-    <!-- KEYBOARD EVENTS -->
-    <div class="topic-box">
-        <h3>2. Keyboard Events</h3>
-
-        <input type="text" id="keyboardInput"
-               placeholder="Type something here">
-
-        <p id="keyboardOutput">Keyboard event output appears here.</p>
-    </div>
-
-    <!-- FORM EVENTS -->
-    <div class="topic-box">
-        <h3>3. Form Events</h3>
-
-        <form id="demoForm">
-
-            <label for="studentInput">Enter your name:</label>
-
-            <input type="text" id="studentInput"
-                   placeholder="Your name" required>
-
-            <br><br>
-
-            <label for="courseSelect">Select your course:</label>
-
-            <select id="courseSelect">
-                <option value="">Select Course</option>
-                <option value="CSE">CSE</option>
-                <option value="ECE">ECE</option>
-                <option value="EEE">EEE</option>
-            </select>
-
-            <br><br>
-
-            <button type="submit" class="demo-btn">
-                Submit
-            </button>
-
-        </form>
-
-        <p id="formOutput">Form event output appears here.</p>
-    </div>
-
-    <!-- WINDOW EVENTS -->
-    <div class="topic-box">
-        <h3>4. Window and Document Events</h3>
-
-        <p id="windowOutput">
-            Resize your browser window to see the event.
-        </p>
-
-    </div>
-
-</section>
-<!-- JAVASCRIPT EVENT TRIGGERS SECTION -->
-<section id="triggers" class="content-section">
-
-    <h2>JavaScript Event Triggers</h2>
-
-    <p>
-        JavaScript provides different methods to handle and trigger events.
-    </p>
-
-    <!-- INLINE EVENT -->
-    <div class="topic-box">
-        <h3>1. Inline Event Handling</h3>
-
-        <button onclick="inlineMessage()" class="demo-btn">
-            Inline Click
-        </button>
-    </div>
-
-    <!-- DOM EVENT PROPERTY -->
-    <div class="topic-box">
-        <h3>2. DOM Event Property</h3>
-
-        <button id="domBtn" class="demo-btn">
-            DOM Property Click
-        </button>
-    </div>
-
-    <!-- ADD EVENT LISTENER -->
-    <div class="topic-box">
-        <h3>3. addEventListener()</h3>
-
-        <button id="addBtn" class="demo-btn">
-            Add Event Listener
-        </button>
-    </div>
-
-    <!-- REMOVE EVENT LISTENER -->
-    <div class="topic-box">
-        <h3>4. removeEventListener()</h3>
-
-        <button id="removeBtn" class="demo-btn">
-            Remove Event Listener
-        </button>
-    </div>
-
-    <!-- PROGRAMMATIC CLICK -->
-    <div class="topic-box">
-        <h3>5. Programmatic click()</h3>
-
-        <button id="actualBtn" class="demo-btn">
-            Actual Button
-        </button>
-
-        <button id="programBtn" class="demo-btn">
-            Trigger Actual Button
-        </button>
-    </div>
-
-    <!-- CUSTOM EVENT -->
-    <div class="topic-box">
-        <h3>6. CustomEvent and dispatchEvent()</h3>
-
-        <button id="customBtn" class="demo-btn">
-            Dispatch Custom Event
-        </button>
-    </div>
-
-    <p id="triggerOutput" class="output-box">
-        Event trigger output appears here.
-    </p>
-
-</section>
-<!-- JAVASCRIPT POPUP BOXES SECTION -->
-<section id="popups" class="content-section">
-
-    <h2>JavaScript Popup Boxes</h2>
-
-    <p>
-        JavaScript provides popup boxes to display messages,
-        receive confirmation and collect user input.
-    </p>
-
-    <!-- ALERT BOX -->
-    <div class="topic-box">
-        <h3>1. Alert Box</h3>
-
-        <p>Displays a message to the user.</p>
-
-        <button onclick="showAlert()" class="demo-btn">
-            Show Alert
-        </button>
-    </div>
-
-    <!-- CONFIRM BOX -->
-    <div class="topic-box">
-        <h3>2. Confirm Box</h3>
-
-        <p>Asks the user to confirm or cancel an action.</p>
-
-        <button onclick="showConfirm()" class="demo-btn">
-            Show Confirm
-        </button>
-    </div>
-
-    <!-- PROMPT BOX -->
-    <div class="topic-box">
-        <h3>3. Prompt Box</h3>
-
-        <p>Asks the user to enter some information.</p>
-
-        <button onclick="showPrompt()" class="demo-btn">
-            Show Prompt
-        </button>
-    </div>
-
-    <p id="popupOutput" class="output-box">
-        Popup results will appear here.
-    </p>
-
 </section>
 <!-- FOOD MENU AND SHOPPING CART SECTION -->
 <section id="menu" class="content-section">
@@ -403,6 +74,7 @@
     <div class="food-menu">
 
         <div class="food-card">
+            <img src="images/fried-rice.webp" alt="veg fried rice">
             <h3>Veg Fried Rice</h3>
             <p>Price: ₹80</p>
             <button class="demo-btn" onclick="addToCart('Veg Fried Rice', 80)">
@@ -411,6 +83,7 @@
         </div>
 
         <div class="food-card">
+            <img src="images/chicken-biryani.webp" alt="chicken biryani">
             <h3>Chicken Biryani</h3>
             <p>Price: ₹150</p>
             <button class="demo-btn" onclick="addToCart('Chicken Biryani', 150)">
@@ -419,6 +92,7 @@
         </div>
 
         <div class="food-card">
+            <img src="images/masala-dosa.webp" alt=="masala dosa">
             <h3>Masala Dosa</h3>
             <p>Price: ₹60</p>
             <button class="demo-btn" onclick="addToCart('Masala Dosa', 60)">
@@ -427,6 +101,7 @@
         </div>
 
         <div class="food-card">
+            <img src="images/sandwich.webp" alt="sandwich">
             <h3>Sandwich</h3>
             <p>Price: ₹50</p>
             <button class="demo-btn" onclick="addToCart('Sandwich', 50)">
@@ -435,6 +110,7 @@
         </div>
 
         <div class="food-card">
+            <img src="images/fresh- juice.webp" alt="fresh juice">
             <h3>Fresh Juice</h3>
             <p>Price: ₹40</p>
             <button class="demo-btn" onclick="addToCart('Fresh Juice', 40)">
@@ -445,7 +121,7 @@
     </div>
 
     <!-- SHOPPING CART -->
-    <div class="cart-section">
+    <div class="cart-section",id="cart">
 
         <h2>My Shopping Cart</h2>
 
@@ -473,6 +149,19 @@
 
     </div>
 
+</section>
+<!-- CONTACT US SECTION -->
+<section id="contact" class="content-section">
+    <h2>Contact Us</h2>
+
+    <p>Have any questions? Contact our campus canteen.</p>
+
+    <div class="contact-info">
+        <p><strong>Location:</strong> College Campus</p>
+        <p><strong>Email:</strong> campuscanteen@gmail.com</p>
+        <p><strong>Phone:</strong> +91 98765 43210</p>
+        <p><strong>Opening Hours:</strong> 9:00 AM - 5:00 PM</p>
+    </div>
 </section>
 </main>
 <footer>
