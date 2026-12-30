@@ -162,3 +162,101 @@ function placeOrder() {
 
 // INITIAL BILL DISPLAY
 displayCart();
+// TYPEWRITER.JS ANIMATION
+
+const typingText = document.getElementById("typing-text");
+
+const typewriter = new Typewriter(typingText, {
+    loop: true,
+    delay: 75
+});
+
+typewriter
+    .typeString("Welcome to RGUKT Canteen!")
+    .pauseFor(1500)
+    .deleteAll()
+    .typeString("Order Your Favourite Food!")
+    .pauseFor(1500)
+    .deleteAll()
+    .typeString("Eat well,Study well!")
+    .pauseFor(1500)
+    .deleteAll()
+    .start();
+// PARTICLES.JS BACKGROUND
+
+particlesJS("particles-js", {
+    "particles": {
+        "number": {
+            "value": 50,
+            "density": {
+                "enable": true,
+                "value_area": 800
+            }
+        },
+
+        "color": {
+            "value": "#713b2e"
+        },
+
+        "shape": {
+            "type": "circle"
+        },
+
+        "opacity": {
+            "value": 0.5
+        },
+
+        "size": {
+            "value": 4,
+            "random": true
+        },
+
+        "line_linked": {
+            "enable": true,
+            "distance": 150,
+            "color": "#b87950",
+            "opacity": 0.4,
+            "width": 1
+        },
+
+        "move": {
+            "enable": true,
+            "speed": 2,
+            "direction": "none",
+            "random": false,
+            "straight": false,
+            "out_mode": "out"
+        }
+    },
+
+    "interactivity": {
+        "detect_on": "canvas",
+
+        "events": {
+            "onhover": {
+                "enable": true,
+                "mode": "grab"
+            },
+
+            "onclick": {
+                "enable": true,
+                "mode": "push"
+            }
+        },
+
+        "modes": {
+            "grab": {
+                "distance": 140,
+                "line_linked": {
+                    "opacity": 1
+                }
+            },
+
+            "push": {
+                "particles_nb": 4
+            }
+        }
+    },
+
+    "retina_detect": true
+});
