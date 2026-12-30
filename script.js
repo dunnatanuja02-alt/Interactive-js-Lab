@@ -260,3 +260,14 @@ particlesJS("particles-js", {
 
     "retina_detect": true
 });
+// VANILLA TILT.JS - 3D FOOD CARD EFFECT
+
+VanillaTilt.init(document.querySelectorAll(".food-card"), {
+    max: 12,
+    speed: 600,
+    glare: true,
+    "max-glare": 0.2,
+    scale: 1.03,
+    perspective: 1000,
+    transition: true
+});
